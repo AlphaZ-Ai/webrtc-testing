@@ -1,4 +1,4 @@
-module github.com/pion/example-webrtc-applications/v3
+module github.com/AlphaZ-Ai/webrtc-testing
 
 go 1.13
 
